@@ -1,0 +1,5 @@
+refs/
+test_*/
+*.txt
+__pycache__/
+.DS_Store
